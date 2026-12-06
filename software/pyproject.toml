@@ -1,6 +1,6 @@
 [project]
 name = "sfal"
-version = "1.0.0"
+version = "1.1.0"
 description = "Smart Factory Assembly Line: servidor da linha, painel e simulador que executa o firmware real"
 requires-python = ">=3.12,<3.13"
 dependencies = [
